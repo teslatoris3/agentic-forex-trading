@@ -1,5 +1,11 @@
 # Agentic Forex Trading
 
+![Agent tool-calling loop](./portfolio/motion-agent-loop.gif)
+
+| Architecture | Backtest (real data) | Trade thesis (real output) |
+|---|---|---|
+| ![Architecture](./portfolio/01-architecture.png) | ![Backtest equity](./portfolio/02-backtest-equity.png) | ![Trade thesis](./portfolio/03-trade-thesis.png) |
+
 A forex market-analysis system built around a **tool-calling LLM agent** that
 reasons over a **Neo4j knowledge graph** (KAG) and a **retrieval-augmented**
 document store (RAG) to produce explainable trade theses — with a
